@@ -53,3 +53,10 @@ kitty, Ghostty and foot. Terminals without kitty graphics or sixel pictures are 
 ## License
 
 MIT. Bundled fonts under the SIL Open Font License: JetBrains Mono (`crates/pchart-draw/assets/OFL-JetBrainsMono.txt`) and Noto Sans (`crates/pchart-draw/assets/OFL-NotoSans.txt`). Holiday data comes from [python-holidays](https://github.com/vacanza/holidays) (MIT); see [data/README.md](data/README.md).
+
+---
+
+## Credits
+
+This repository is a copy of [**HANCORE-linux/pChart**](https://github.com/HANCORE-linux/pChart), shared by [hassanahmed3286](https://github.com/hassanahmed3286) as part of the **VOIDLINE** portfolio.
+All original work © HANCORE, released under the MIT License — see `LICENSE`. The full original commit history is kept.
